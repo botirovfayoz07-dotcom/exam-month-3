@@ -1,0 +1,58 @@
+:root {
+  --bg: #fafafa;
+  --text: #111;
+  --card: #fff;
+}
+
+body.dark {
+  --bg: #202c37;
+  --text: #fff;
+  --card: #2b3945;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: var(--card);
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+input, select, button {
+  padding: 10px;
+}
+
+.countries {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
